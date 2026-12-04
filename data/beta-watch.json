@@ -1,35 +1,11 @@
 {
-  "version": "v4.7.54",
-  "revision": "17351124",
+  "version": "v4.7.55",
+  "revision": "17442969",
   "source": "https://hsr.gachabase.net/changelog/beta?lang=en",
-  "checkedAt": "2026-12-01T05:49:43.466158+00:00",
+  "checkedAt": "2026-12-04T04:23:04.315932+00:00",
   "status": "MONITOR — changes indicate a new revision, not confirmed final kit",
   "changes": {
     "Characters": [
-      {
-        "type": "UPDATED",
-        "name": "Stelle"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Caelus"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Stelle"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Caelus"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Stelle"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Caelus"
-      },
       {
         "type": "UPDATED",
         "name": "Astra Yao"
@@ -37,90 +13,145 @@
       {
         "type": "UPDATED",
         "name": "Ellen"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Robin • Summeretto"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Aeon ★ Aha"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Himeko • Nova"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Mortenax Blade"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Silver Wolf LV.999"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Pearl"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Yao Guang"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Cyrene"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Evernight"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Cerydra"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Hyacine"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Castorice"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Tribbie"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Jade"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Sunday"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Robin"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Sparkle"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Ruan Mei"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Fugue"
-      },
-      {
-        "type": "UPDATED",
-        "name": "Lingsha"
       }
     ]
   },
   "history": [
+    {
+      "from": "v4.7.54",
+      "to": "v4.7.55",
+      "fromRevision": "17351124",
+      "toRevision": "17442969",
+      "at": "2026-12-04T04:23:04.315932+00:00",
+      "previous": {
+        "Characters": [
+          {
+            "type": "UPDATED",
+            "name": "Stelle"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Caelus"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Stelle"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Caelus"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Stelle"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Caelus"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Astra Yao"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Ellen"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Robin • Summeretto"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Aeon ★ Aha"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Himeko • Nova"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Mortenax Blade"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Silver Wolf LV.999"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Pearl"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Yao Guang"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Cyrene"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Evernight"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Cerydra"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Hyacine"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Castorice"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Tribbie"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Jade"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Sunday"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Robin"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Sparkle"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Ruan Mei"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Fugue"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Lingsha"
+          }
+        ]
+      },
+      "current": {
+        "Characters": [
+          {
+            "type": "UPDATED",
+            "name": "Astra Yao"
+          },
+          {
+            "type": "UPDATED",
+            "name": "Ellen"
+          }
+        ]
+      }
+    },
     {
       "from": "v4.7.53",
       "to": "v4.7.54",
